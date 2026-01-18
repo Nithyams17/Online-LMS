@@ -1,0 +1,27 @@
+/* App.css */
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;  /* full viewport height */
+}
+
+.main-content {
+  flex-grow: 1;  /* takes all remaining space */
+  padding: 20px; /* optional padding */
+  background-color: #f9f9f9; /* optional background */
+}
+
+/* Footer styling */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 15px 20px;
+}

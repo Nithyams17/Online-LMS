@@ -1,0 +1,154 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Container */
+.view-container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.view-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 600;
+  font-size: 28px;
+  color: #222;
+}
+
+/* Course list */
+.course-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each course card */
+.course-card {
+  border: 1px solid #ddd;
+  padding: 15px 20px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  background-color: #fff;
+}
+
+/* Course details */
+.course-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.course-card p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+/* Video container */
+.video-container {
+  margin: 10px 0;
+}
+
+.video-container video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+/* PDF links */
+.pdf-container {
+  margin: 6px 0;
+}
+
+.pdf-container a {
+  color: #0066cc;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.pdf-container a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+button {
+  padding: 7px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button + button {
+  margin-left: 10px;
+}
+
+button:focus {
+  outline: none;
+}
+
+button.edit-btn {
+  background-color: #007bff;
+  color: white;
+}
+
+button.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+button.save-btn {
+  background-color: #28a745;
+  color: white;
+}
+
+button.cancel-btn {
+  background-color: #6c757d;
+  color: white;
+}
+
+/* Inputs and textarea in edit section */
+.edit-section input[type="text"],
+.edit-section input[type="number"],
+.edit-section textarea,
+.edit-section input[type="file"] {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 8px 0 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+/* Textarea */
+.edit-section textarea {
+  min-height: 80px;
+}
+.course-card h3,
+.course-card p {
+  color: black;
+}
+

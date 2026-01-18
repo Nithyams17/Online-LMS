@@ -1,0 +1,207 @@
+.admin-comments-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e3a8a;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+
+.comment-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  overflow-x: auto;
+  max-height: 75vh;
+  overflow-y: auto;
+}
+
+/* Headers and Rows */
+.grid-header,
+.grid-row {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr 1fr 3fr 1.8fr;
+  padding: 14px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  align-items: center;
+  transition: all 0.2s ease-in-out;
+  word-wrap: break-word;
+}
+
+.grid-header {
+  font-weight: bold;
+  background: linear-gradient(to right, #3b82f6, #60a5fa);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.grid-row {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  animation: fadeInUp 0.4s ease-in-out both;
+  position: relative;
+}
+
+.grid-row:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.grid-row:hover {
+  background-color: #dbeafe;
+  transform: scale(1.005);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.grid-row div {
+  padding-right: 10px;
+}
+
+/* Rating with star */
+.grid-row div:nth-child(3) {
+  font-weight: bold;
+  color: #15803d;
+  position: relative;
+}
+.grid-row div:nth-child(3)::after {
+  content: ' ★';
+  color: gold;
+}
+
+/* Rating badge styling */
+.rating-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: white;
+  margin-left: 6px;
+}
+
+.rating-5 { background-color: #16a34a; } /* Excellent */
+.rating-4 { background-color: #3b82f6; } /* Good */
+.rating-3 { background-color: #f59e0b; } /* Average */
+.rating-2,
+.rating-1 { background-color: #dc2626; } /* Poor */
+
+/* Highlight recent or new comments */
+.grid-row.new-comment {
+  border-left: 5px solid #2563eb;
+  background-color: #e0f2fe;
+  animation: pulseNew 2s ease-in-out 1;
+}
+
+/* Tooltip on hover */
+.grid-row:hover::after {
+  content: "Click to view details";
+  position: absolute;
+  bottom: -20px;
+  right: 15px;
+  background-color: #1e3a8a;
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+/* Scrollbar Styling */
+.comment-grid::-webkit-scrollbar {
+  width: 8px;
+}
+.comment-grid::-webkit-scrollbar-track {
+  background: #e5e7eb;
+  border-radius: 10px;
+}
+.comment-grid::-webkit-scrollbar-thumb {
+  background: #60a5fa;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .grid-header,
+  .grid-row {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 10px;
+    font-size: 14px;
+  }
+
+  .grid-header div:nth-child(n+3),
+  .grid-row div:nth-child(n+3) {
+    display: none;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+}
+
+/* Fade in animation */
+@keyframes fadeInUp {
+  0% {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
+
+/* Pulse effect for new */
+@keyframes pulseNew {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.5);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(37, 99, 235, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
+  }
+}
+
+/* Floating Action Button */
+.admin-fab {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #1d4ed8;
+  color: #fff;
+  border: none;
+  padding: 14px 18px;
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+  z-index: 999;
+}
+
+.admin-fab:hover {
+  background-color: #2563eb;
+  transform: scale(1.1);
+}
+
+/* Smooth transitions for interaction */
+.grid-row, .grid-header {
+  transition: all 0.3s ease-in-out;
+}

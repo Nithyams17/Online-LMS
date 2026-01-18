@@ -1,0 +1,54 @@
+/* Header.css */
+
+header {
+  background-color: #004080;  /* Dark blue background */
+  color: white;
+  padding: 20px 40px;
+  font-family: Arial, sans-serif;
+  position: relative; /* for absolute positioning of nav */
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+header h2 {
+  margin: 5px 0 20px 0;
+  font-weight: normal;
+  font-size: 1rem;
+  font-style: italic;
+  color: #cce0ff;
+  text-align: center;
+}
+
+nav {
+  position: absolute;
+  top: 50%;
+  right: 40px;
+  transform: translateY(-50%);
+}
+
+.nav-links {
+  list-style: none;       /* Remove bullets */
+  padding: 0;
+  margin: 0;
+  display: flex;          /* Display links in a row */
+  gap: 30px;              /* Space between links */
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: underline; /* underline always */
+  font-weight: normal;
+  font-size: 1.1rem;
+  font-family: 'Courier New', Courier, monospace; /* changed font family */
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #ffcc00;   /* Hover color */
+  cursor: pointer;
+}

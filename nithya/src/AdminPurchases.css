@@ -1,0 +1,242 @@
+/* Container */
+.admin-purchases {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px 30px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Title */
+.admin-purchases h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* Top Controls */
+.top-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  flex: 1 1 280px;
+  max-width: 400px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1.8px solid #bbb;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  background-color: #fafafa;
+}
+
+.search-input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px #007bff44;
+  outline: none;
+  background-color: #fff;
+}
+
+.items-per-page {
+  padding: 9px 14px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1.8px solid #bbb;
+  cursor: pointer;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  min-width: 110px;
+  user-select: none;
+}
+
+.items-per-page:hover,
+.items-per-page:focus {
+  border-color: #007bff;
+  background: #fff;
+  outline: none;
+}
+
+.reset-btn, .export-btn {
+  padding: 9px 18px;
+  font-weight: 700;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  color: white;
+  min-width: 110px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+  user-select: none;
+}
+
+.reset-btn {
+  background-color: #6c757d;
+  box-shadow: 0 3px 10px #6c757daa;
+}
+
+.reset-btn:hover {
+  background-color: #5a6268;
+  box-shadow: 0 4px 14px #5a6268cc;
+}
+
+.export-btn {
+  background-color: #28a745;
+  box-shadow: 0 3px 10px #28a745aa;
+}
+
+.export-btn:hover {
+  background-color: #218838;
+  box-shadow: 0 4px 14px #218838cc;
+}
+
+/* Total count text */
+.total-count {
+  text-align: center;
+  font-size: 17px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #555;
+}
+
+/* Table */
+.purchase-table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 6px 20px #00000011;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.purchase-table thead {
+  background-color: #007bff;
+  color: white;
+  font-weight: 600;
+}
+
+.purchase-table th, .purchase-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+.purchase-table th.clickable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.purchase-table th.clickable:hover {
+  background-color: #0056b3;
+}
+
+.purchase-table tbody tr:hover {
+  background-color: #f1f9ff;
+}
+
+/* Highlight search terms */
+mark {
+  background-color: #ffe066;
+  color: #222;
+  padding: 0 3px;
+  border-radius: 2px;
+}
+
+/* Pagination */
+.pagination {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+
+.pagination button {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: 1.8px solid #bbb;
+  background-color: #fafafa;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+  user-select: none;
+  transition: all 0.3s ease;
+}
+
+.pagination button:hover:not(:disabled) {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+  box-shadow: 0 3px 10px #007bff88;
+}
+
+.pagination button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 720px) {
+  .purchase-table thead {
+    display: none; /* Hide table header on small screens */
+  }
+
+  .purchase-table, .purchase-table tbody, .purchase-table tr, .purchase-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .purchase-table tr {
+    margin-bottom: 18px;
+    box-shadow: 0 3px 10px #00000011;
+    border-radius: 10px;
+    padding: 14px 18px;
+  }
+
+  .purchase-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+    font-size: 14px;
+    border: none;
+    border-bottom: 1px solid #eee;
+  }
+
+  .purchase-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 18px;
+    width: 45%;
+    padding-left: 12px;
+    font-weight: 600;
+    text-align: left;
+    color: #555;
+  }
+
+  .pagination {
+    flex-wrap: wrap;
+  }
+}
+.export-btn,
+.reset-btn {
+  padding: 4px 6px;      /* less horizontal padding */
+  font-size: 12px;
+  border-radius: 4px;
+  margin-left: 8px;
+  min-width: 60px;       /* smaller minimum width */
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

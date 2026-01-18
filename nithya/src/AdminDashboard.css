@@ -1,0 +1,59 @@
+/* AdminDashboard.css */
+
+.dashboard-container {
+  max-width: 750px;
+  margin: 50px auto;
+  padding: 40px 35px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  text-align: center;
+  color: #333;
+}
+
+.dashboard-container h2 {
+  font-size: 2.4rem;
+  margin-bottom: 30px;
+  letter-spacing: 0.8px;
+  font-weight: 700;
+  color: #222;
+}
+
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  margin-bottom: 40px;
+}
+
+.button-group button {
+  background-color: #3b82f6; /* Bright blue */
+  border: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.15rem;
+  padding: 14px 28px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  min-width: 160px;
+  box-shadow: 0 3px 8px rgba(59, 130, 246, 0.4);
+  user-select: none;
+}
+
+.button-group button:hover {
+  background-color:forestgreen;
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.5);
+}
+
+.button-group button.logout {
+  background-color: #ef4444; /* Soft red */
+  box-shadow: 0 3px 8px rgba(239, 68, 68, 0.4);
+}
+
+.button-group button.logout:hover {
+  background-color: #b91c1c;
+  box-shadow: 0 6px 16px rgba(185, 28, 28, 0.6);
+}

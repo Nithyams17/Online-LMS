@@ -1,0 +1,124 @@
+.full-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 0 20px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px 12px;
+  font-size: 1rem;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.courses-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.courses-table th,
+.courses-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  vertical-align: top;
+  text-align: left;
+}
+
+.courses-table th {
+  background-color: #f2f2f2;
+}
+
+.videos-cell video.video-small {
+  width: 100px;
+  height: 60px;
+  margin: 3px;
+  cursor: pointer;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.videos-cell video.video-large {
+  width: 240px;
+  height: 135px;
+  margin: 3px;
+  cursor: pointer;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.pdfs-cell a.pdf-link {
+  display: inline-block;
+  margin: 3px 6px 3px 0;
+  padding: 4px 8px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.pdfs-cell a.pdf-link:hover {
+  background-color: #0056b3;
+}
+
+.buy-button,
+.feedback-button {
+  padding: 8px 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.buy-button:hover,
+.feedback-button:hover {
+  background-color: #0056b3;
+}
+.videos-cell video.video-small {
+  width: 160px;       /* increased from 100px */
+  height: 90px;       /* increased from 60px */
+  margin: 8px;        /* more space around */
+  cursor: pointer;
+  border-radius: 6px;
+  object-fit: cover;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+.videos-cell video.video-large {
+  width: 320px;       /* increased from 240px */
+  height: 180px;      /* increased from 135px */
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  object-fit: cover;
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+/* Optional: make videos wrap nicely inside cell */
+.videos-cell {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;  /* spacing between videos */
+  max-width: 340px; /* Optional max width to prevent too wide cell */
+}
+.courses-table th:nth-child(5),
+.courses-table td:nth-child(5) {
+  width: 500px; /* Set a fixed wider width for the videos column */
+}
